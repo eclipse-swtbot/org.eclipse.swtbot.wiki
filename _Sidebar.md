@@ -1,6 +1,6 @@
 ## **[Home - SWTBot Wiki](Home)**
 ### [Website](https://www.eclipse.org/swtbot)
-### [Update Sites](Home#Update_Sites)
+### [Update Sites](Home#Update-Sites)
 ## **Community**
 ### [Mailing List](https://dev.eclipse.org/mailman/listinfo/swtbot-dev)
 ### [Forums/Newsgroups](https://www.eclipse.org/forums/index.php/f/74/)
