@@ -65,9 +65,9 @@ SWTBot requires that tests run on a non-UI thread, so that
 unit-test code won't work. If you run tests on the UI thread, they will
 eventually block the UI at some point in time. Take a look into the FAQ
 for
-[explanations](FAQ#Why_do_tests_run_on_a_non-UI_thread? "wikilink")
+[explanations](FAQ#Why-do-tests-run-on-a-non-UI-thread? "wikilink")
 and
-[workaround](FAQ#How_do_I_execute_parts_of_tests_that_need_UI_thread? "wikilink").
+[workaround](FAQ#How-do-I-execute-parts-of-tests-that-need-UI-thread? "wikilink").
 
 ### Getting started with SWTBot for Eclipse Plugins
 
@@ -159,7 +159,7 @@ to use GEF and/or GMF plugins to make some checks on diagram.
 
 If you like to get started with working examples, you can take a look at
 the following URL, or [check them
-out](Contributing#Getting_the_source "wikilink") in your
+out](Contributing#Getting-the-source "wikilink") in your
 workspace.
 
 Example GEF project:
