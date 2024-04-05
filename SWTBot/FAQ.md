@@ -136,7 +136,7 @@ list](SWTBot/Support "wikilink").
 ### Does SWTBot support my keyboard layout?
 
 Yes it does. See
-[SWTBot/Keyboard_Layouts](SWTBot/Keyboard_Layouts "wikilink") for how
+[Keyboard Layouts](Keyboard_Layouts "wikilink") for how
 to configure SWTBot for your own keyboard layout.
 
 ### How do I use SWTBot to test native dialogs (File Dialogs, Color Dialogs, etc)?
