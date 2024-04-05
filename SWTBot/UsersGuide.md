@@ -65,9 +65,9 @@ SWTBot requires that tests run on a non-UI thread, so that
 unit-test code won't work. If you run tests on the UI thread, they will
 eventually block the UI at some point in time. Take a look into the FAQ
 for
-[explanations](SWTBot/FAQ#Why_do_tests_run_on_a_non-UI_thread? "wikilink")
+[explanations](FAQ#Why_do_tests_run_on_a_non-UI_thread? "wikilink")
 and
-[workaround](SWTBot/FAQ#How_do_I_execute_parts_of_tests_that_need_UI_thread? "wikilink").
+[workaround](FAQ#How_do_I_execute_parts_of_tests_that_need_UI_thread? "wikilink").
 
 ### Getting started with SWTBot for Eclipse Plugins
 
@@ -159,7 +159,7 @@ to use GEF and/or GMF plugins to make some checks on diagram.
 
 If you like to get started with working examples, you can take a look at
 the following URL, or [check them
-out](SWTBot/Contributing#Getting_the_source "wikilink") in your
+out](Contributing#Getting_the_source "wikilink") in your
 workspace.
 
 Example GEF project:
@@ -218,13 +218,10 @@ is not possible on mainEditPart
 
 SWTBot comes with a tool that generates some code based on events
 performed at runtime. It makes writing tests easier and faster. See
-[SWTBot/Generator](SWTBot/Generator "wikilink").
+[Generator](Generator "wikilink").
 
 # Migration to SLF4J logging
 
 SWTBot 4.0.0 has removed its use of org.apache.log4j and is instead
 using the org.slf4j.api facade for its logging. See
-[SWTBot/MigrationToSLF4J](SWTBot/MigrationToSLF4J "wikilink")
-
-[Category:Draft Documentation](Category:Draft_Documentation "wikilink")
-[Category:SWTBot](Category:SWTBot "wikilink")
+[MigrationToSLF4J](MigrationToSLF4J "wikilink")
