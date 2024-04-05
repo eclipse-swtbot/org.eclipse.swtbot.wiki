@@ -1,0 +1,3 @@
+  - [Ketan's blog](http://ketan.padegaonkar.name/tag/swtbot)
+  - [Mariot's blog](http://blog.mchv.me/search/label/SWTBot)
+  - [Bonita guys's blog](http://www.bonitasoft.org/blog/tag/swtbot/)
