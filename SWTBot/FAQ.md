@@ -69,7 +69,7 @@ public void testDiagram() throws ExecutionException {
 
 PDE-Junit tests run on the UI thread. SWTBot needs that tests run on a
 non-UI thread, hence a new run configuration. See [Why do tests run on a
-non-UI thread?](#Why_do_tests_run_on_a_non-UI_thread? "wikilink") for
+non-UI thread?](FAQ#why-do-tests-run-on-a-non-ui-thread "wikilink") for
 more info. You could also run SWTBot test as plain JUnit/PDE tests, just
 ensure that the "Run in UI Thread" checkbox is not ticked.
 
