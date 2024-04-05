@@ -13,7 +13,7 @@ own set of assertions that are useful for SWT. You can also use your own
 assertion framework with SWTBot.
 
 SWTBot can record and playback tests and integrates with Eclipse, and
-also provides for [ant tasks](SWTBot/Ant "wikilink") so that you can run
+also provides for [ant tasks](Ant "wikilink") so that you can run
 your builds from within CruiseControl or any other CI tool that you use.
 
 SWTBot can run on all platforms that SWT runs on. Very few other testing
@@ -43,14 +43,14 @@ It is currently **SWTBot 4.2.0**.
 
 ### Details & Older releases
 
-See [Releases](SWTBot/Releases) page.
+See [Releases] page.
 
 ## Documentation
 
 Internal links (should be up-to-date)
 
-  - [UserGuide](SWTBot/UserGuide "wikilink")
-  - [FAQ](SWTBot/FAQ "wikilink")
+  - [UserGuide]
+  - [FAQ]
 
 External links and articles
 
@@ -58,13 +58,13 @@ External links and articles
 
 ## Support and community
 
-  - [Newsgroups](SWTBot/Support "wikilink") |
+  - [Newsgroups](Support) |
     <news://news.eclipse.org/eclipse.swtbot> | [Request a password](http://www.eclipse.org/newsgroups/register.php)
   - [Mailing list](https://dev.eclipse.org/mailman/listinfo/swtbot-dev)
   - [SWTBot on Eclipse Community Forums](http://www.eclipse.org/forums/index.php?t=thread&frm_id=74)
 
 ## Links
 
-  - [How to Contribute](SWTBot/Contributing "wikilink"): Sources, builds, ...
+  - [How to Contribute](Contributing): Sources, builds, ...
   - [Old project page at SourceForge](http://swtbot.sourceforge.net)
 
