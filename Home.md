@@ -43,14 +43,14 @@ It is currently **SWTBot 4.2.0**.
 
 ### Details & Older releases
 
-See [Releases] page.
+See [Releases](Releases) page.
 
 ## Documentation
 
 Internal links (should be up-to-date)
 
-  - [UserGuide]
-  - [FAQ]
+  - [UserGuide](UserGuide)
+  - [FAQ](FAQ)
 
 External links and articles
 
