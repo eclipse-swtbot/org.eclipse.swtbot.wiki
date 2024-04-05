@@ -291,8 +291,8 @@ for sources:
 14. From <http://portal.eclipse.org>, update Bugzilla in the Committer
     Tools to add the released version as a "version" and the next
     version as a "milestone".
-15. Update wiki pages [Update Sites](Home#Update_Sites "wikilink") and
-    [Releases](Home#Releases "wikilink").
+15. Update wiki pages [Update Sites](Home#Update-Sites "wikilink") and
+    [Releases](Releases "wikilink").
 16. If necessary, update [SWTBot marketplace
     entry](https://marketplace.eclipse.org/content/swtbot). Since it's
     referencing the *releases/latest* URL, no change should be required.
