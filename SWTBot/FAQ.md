@@ -259,18 +259,18 @@ lines in the test.product:
 </features>
 
 Once you have that in place, you can run the tests using the method
-described in [headless execution](SWTBot/Ant "wikilink"). See [this
+described in [headless execution](Automate_test_execution). See [this
 thread](http://www.eclipse.org/forums/index.php?&t=msg&th=153316) for a
 discussion on executing tests with products.
 
 ### Can I test a custom swt control with swtbot?
 
 Yes, it's possible to [Test Custom
-Controls](SWTBot/Testing_Custom_Controls "wikilink") using SWTBot.
+Controls](Testing_Custom_Controls "wikilink") using SWTBot.
 
 ### Can I run SWTBot tests using Hudson/CruiseControl/Whatever?
 
-Yes, see [CI Server Setup](SWTBot/CI_Server "wikilink") for more
+Yes, see [CI Server Setup](CI_Server "wikilink") for more
 information.
 
 ### Can I get more details on a particular widget?
@@ -294,6 +294,3 @@ org.eclipse.swtbot.junit5.feature.group and
 org.eclipse.jdt.junit5.runtime should be added. To capture screenshot on
 failure in JUnit5 SWTBot test, following annotation is required in test-
 @ExtendWith(SWTBotJunit5Extension.class)
-
-[Category:FAQ](Category:FAQ "wikilink") [Category:Draft
-Documentation](Category:Draft_Documentation "wikilink")
