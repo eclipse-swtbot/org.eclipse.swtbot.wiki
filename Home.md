@@ -13,7 +13,7 @@ own set of assertions that are useful for SWT. You can also use your own
 assertion framework with SWTBot.
 
 SWTBot can record and playback tests and integrates with Eclipse, and
-also provides for [ant tasks](Ant "wikilink") so that you can run
+also provides for [ant tasks](Automate_test_execution) so that you can run
 your builds from within CruiseControl or any other CI tool that you use.
 
 SWTBot can run on all platforms that SWT runs on. Very few other testing
