@@ -49,7 +49,7 @@ See [Releases](Releases) page.
 
 Internal links (should be up-to-date)
 
-  - [UserGuide](UserGuide)
+  - [User Guide](UsersGuide)
   - [FAQ](FAQ)
 
 External links and articles
