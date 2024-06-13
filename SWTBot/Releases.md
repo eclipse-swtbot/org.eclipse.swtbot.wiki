@@ -9,26 +9,39 @@ Use Eclipse Install mechanism to install SWTBot. From Eclipse, use 'Help
 Latest release is always available at
 <http://download.eclipse.org/technology/swtbot/releases/latest/>
 ([zipped](http://download.eclipse.org/technology/swtbot/releases/latest/repository.zip)).
-It is currently SWTBot 4.1.0.
+It is currently SWTBot 4.2.0.
 
 ## Latest Snapshot
 
 Snapshots build for current development streams are always available at
 <http://download.eclipse.org/technology/swtbot/snapshots>
 ([zipped](http://download.eclipse.org/technology/swtbot/snapshots/repository.zip)).
-It is currently SWTBot 4.2.0.
+It is currently SWTBot 4.3.0.
 
-## SWTBot 4.2.0 (Current development snapshot)
+## SWTBot 4.3.0 (Current development snapshot)
 
 ''' p2 Site ''' See [\#Latest Snapshot](#Latest_Snapshot "wikilink")
 
 **Changelog**
-<https://bugs.eclipse.org/bugs/buglist.cgi?&classification=Technology&query_format=advanced&target_milestone=4.2.0&product=SWTBot>
+<https://github.com/eclipse-swtbot/org.eclipse.swtbot/issues?q=is%3Aissue+is%3Aclosed>
+
+**Release review**
+<https://projects.eclipse.org/projects/technology.swtbot/releases/4.3.0>
+
+## SWTBot 4.2.0 (Latest release)
+
+''' p2 Site '''
+
+  - <http://download.eclipse.org/technology/swtbot/releases/4.2.0/>
+  - ([zipped](http://download.eclipse.org/technology/swtbot/releases/4.2.0/repository.zip))
+
+**Changelog**
+<https://github.com/eclipse-swtbot/org.eclipse.swtbot/issues?q=is%3Aissue+is%3Aclosed>
 
 **Release review**
 <https://projects.eclipse.org/projects/technology.swtbot/releases/4.2.0>
 
-## SWTBot 4.1.0 (Latest release)
+## SWTBot 4.1.0
 
 ''' p2 Site '''
 
