@@ -288,22 +288,19 @@ for sources:
     and finish the wizard.
 13. Run the swtbot-release job to copy the build to the releases
     download area.
-14. From <http://portal.eclipse.org>, update Bugzilla in the Committer
-    Tools to add the released version as a "version" and the next
-    version as a "milestone".
-15. Update wiki pages [Update Sites](Home#Update-Sites "wikilink") and
+14. Update wiki pages [Update Sites](Home#Update-Sites "wikilink") and
     [Releases](Releases "wikilink").
-16. If necessary, update [SWTBot marketplace
+15. If necessary, update [SWTBot marketplace
     entry](https://marketplace.eclipse.org/content/swtbot). Since it's
     referencing the *releases/latest* URL, no change should be required.
-17. Announce release on swtbot-dev mailing-list and SWTBot forum
+16. Announce release on swtbot-dev mailing-list and SWTBot forum
     ([example](https://dev.eclipse.org/mhonarc/lists/swtbot-dev/msg00698.html)).
-18. Update the simultaneous release aggregator file (swtbot.aggrcon) to
+17. Update the simultaneous release aggregator file (swtbot.aggrcon) to
     point to the new release folder via a [Gerrit change on the correct
     target
     branch](https://wiki.eclipse.org/Simrel/Contributing_to_Simrel_Aggregation_Build#Contribute_via_a_Gerrit_review_.28recommended.29)
     ([example](https://git.eclipse.org/r/72320)).
-19. Change all pom.xml, MANIFEST.MF and feature.xml to use the version
+18. Change all pom.xml, MANIFEST.MF and feature.xml to use the version
     of next release, git commit and push.
 
 [Category:Draft Documentation](Category:Draft_Documentation "wikilink")
