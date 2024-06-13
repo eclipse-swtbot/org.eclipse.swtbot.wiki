@@ -38,7 +38,7 @@ See [\#Latest Snapshot](#Latest_Snapshot "wikilink")
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/4.2.0/repository.zip))
 
 **Changelog**
-<https://github.com/eclipse-swtbot/org.eclipse.swtbot/issues?q=is%3Aissue+is%3Aclosed>
+<https://bugs.eclipse.org/bugs/buglist.cgi?&classification=Technology&query_format=advanced&target_milestone=4.2.0&product=SWTBot>
 
 **Release review**
 <https://projects.eclipse.org/projects/technology.swtbot/releases/4.2.0>
