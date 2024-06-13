@@ -20,7 +20,9 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 4.3.0 (Current development snapshot)
 
-''' p2 Site ''' See [\#Latest Snapshot](#Latest_Snapshot "wikilink")
+**p2 Site**
+
+See [\#Latest Snapshot](#Latest_Snapshot "wikilink")
 
 **Changelog**
 <https://github.com/eclipse-swtbot/org.eclipse.swtbot/issues?q=is%3Aissue+is%3Aclosed>
@@ -30,7 +32,7 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 4.2.0 (Latest release)
 
-''' p2 Site '''
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/4.2.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/4.2.0/repository.zip))
@@ -43,7 +45,7 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 4.1.0
 
-''' p2 Site '''
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/4.1.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/4.1.0/repository.zip))
@@ -56,7 +58,7 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 4.0.0
 
-''' p2 Site '''
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/4.0.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/4.0.0/repository.zip))
@@ -69,7 +71,7 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 3.1.0
 
-''' p2 Site '''
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/3.1.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/3.1.0/repository.zip))
@@ -82,7 +84,7 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 3.0.0
 
-''' p2 Site '''
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/3.0.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/3.0.0/repository.zip))
@@ -95,7 +97,7 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 2.8.0
 
-''' p2 Site '''
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/2.8.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/2.8.0/repository.zip))
@@ -108,7 +110,7 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 2.7.0
 
-''' p2 Site '''
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/2.7.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/2.7.0/repository.zip))
@@ -121,7 +123,7 @@ It is currently SWTBot 4.3.0.
 
 ## SWTBot 2.6.0
 
-''' p2 Site '''
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/2.6.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/2.6.0/repository.zip))
@@ -216,7 +218,7 @@ Non code aspects
 
 ## SWTBot 2.1.1
 
-### p2 Site
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/2.1.1/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/2.1.1/repository.zip))
@@ -230,7 +232,7 @@ Non code aspects
 
 ## SWTBot 2.1.0
 
-### p2 Site
+**p2 Site**
 
   - <http://download.eclipse.org/technology/swtbot/releases/2.1.0/>
   - ([zipped](http://download.eclipse.org/technology/swtbot/releases/2.1.0/repository.zip))
@@ -252,7 +254,7 @@ Breaking changes
 Compatible with Eclipse Helios, Indigo and Juno (with some more or less
 important bugs)
 
-### p2 Site
+**p2 Site**
 
 <http://download.eclipse.org/technology/swtbot/helios/dev-build/update-site>
 
@@ -268,7 +270,8 @@ TODO: link to old changelog
 
 Compatible with Eclipse Galileo
 
-### p2 Site
+**p2 Site**
+
 
 <http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site>
 
@@ -284,7 +287,8 @@ TODO: link to old changelog
 
 Compatible with Eclipse Ganymede
 
-### p2 Site
+**p2 Site**
+
 
 <http://download.eclipse.org/technology/swtbot/ganymede/dev-build/update-site>
 
