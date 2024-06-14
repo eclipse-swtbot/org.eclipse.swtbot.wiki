@@ -25,7 +25,7 @@ It is currently SWTBot 4.3.0.
 See [\#Latest Snapshot](#Latest_Snapshot "wikilink")
 
 **Changelog**
-<https://github.com/eclipse-swtbot/org.eclipse.swtbot/issues?q=is%3Aissue+is%3Aclosed>
+<https://github.com/eclipse-swtbot/org.eclipse.swtbot/issues?q=is%3Aissue+is%3Aclosed+milestone%3A4.3.0>
 
 **Release review**
 <https://projects.eclipse.org/projects/technology.swtbot/releases/4.3.0>
