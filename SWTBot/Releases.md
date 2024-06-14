@@ -30,15 +30,16 @@ See [\#Latest Snapshot](#Latest_Snapshot "wikilink")
 **Release review**
 <https://projects.eclipse.org/projects/technology.swtbot/releases/4.3.0>
 
-## SWTBot 4.2.0 (Latest release)
+## SWTBot 4.2.1 (Latest release)
 
 **p2 Site**
 
-  - <http://download.eclipse.org/technology/swtbot/releases/4.2.0/>
-  - ([zipped](http://download.eclipse.org/technology/swtbot/releases/4.2.0/repository.zip))
+  - <http://download.eclipse.org/technology/swtbot/releases/4.2.1/>
+  - ([zipped](http://download.eclipse.org/technology/swtbot/releases/4.2.1/repository.zip))
 
 **Changelog**
-<https://bugs.eclipse.org/bugs/buglist.cgi?&classification=Technology&query_format=advanced&target_milestone=4.2.0&product=SWTBot>
+<https://github.com/eclipse-swtbot/org.eclipse.swtbot/issues?q=is%3Aissue+is%3Aclosed+milestone%3A4.2.1>
+<https://github.com/eclipse-swtbot/org.eclipse.swtbot/issues?q=is%3Aissue+is%3Aclosed+milestone%3A4.2.0>
 
 **Release review**
 <https://projects.eclipse.org/projects/technology.swtbot/releases/4.2.0>
