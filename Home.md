@@ -29,7 +29,7 @@ Use Eclipse Install mechanism to install SWTBot. From Eclipse, use 'Help
 Latest release is always available at
 <http://download.eclipse.org/technology/swtbot/releases/latest/> (or
 [zipped](http://download.eclipse.org/technology/swtbot/releases/latest/repository.zip)).
-It is currently **SWTBot 4.2.0** (should be compatible with all target
+It is currently **SWTBot 4.2.1** (should be compatible with all target
 platforms from Mars to 2024-06, most likely compatible with Juno, Kepler
 and Luna).
 
